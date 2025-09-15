@@ -1,0 +1,18 @@
+{% extends "nav.html" %}
+{% load static %}
+{% block content %}
+
+<form method="POST" enctype="multipart/form-data" class="post-form">
+    {% csrf_token %}
+    <div class="container mt-5">
+        {{ update.as_p }}
+
+        <div class="row">
+            <div class="col text-center my-3">
+                <button type="submit" class="btn btn-primary">Update</button>
+            </div>
+        </div>
+    </div>
+</form>
+
+{% endblock %}
